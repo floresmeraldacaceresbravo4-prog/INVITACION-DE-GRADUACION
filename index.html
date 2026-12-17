@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#07111f" />
+  <meta name="description" content="Invitación a la graduación de Arely Josely en Iquitos." />
+  <title>Arely Josely · Noche de graduación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage" id="inicio">
+    <video class="film" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+      <source src="assets/recuerdos-graduacion.mp4" type="video/mp4" />
+    </video>
+    <div class="backdrop"></div>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+    <div class="sparkle-field" aria-hidden="true"></div>
+    <div class="corner-decoration corner-cap" aria-hidden="true"><img src="https://cdn.infypng.com/designs/webp/d20480.webp?v=1" alt="" /></div>
+    <div class="corner-decoration corner-diploma" aria-hidden="true"><img src="https://cdn.infypng.com/designs/webp/d20480.webp?v=1" alt="" /></div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Inicio de la invitación"><span>A</span><i>J</i></a>
+      <nav class="menu" aria-label="Secciones de la invitación">
+        <button class="menu-item active" data-scene="0">Inicio</button>
+        <button class="menu-item" data-scene="1">Fotos</button>
+        <button class="menu-item" data-scene="2">Lugar</button>
+        <button class="menu-item" data-scene="3">Gracias</button>
+      </nav>
+      <button class="sound-button" id="soundButton" aria-label="Activar música"><span>♫</span><b id="soundText">Activar música</b></button>
+    </header>
+
+    <div class="scene-stage" aria-live="polite">
+      <section class="scene scene-main active" data-index="0">
+        <div class="kicker"><span></span> Una meta, mil sueños por cumplir <span></span></div>
+        <div class="cap-mark" aria-hidden="true"><svg viewBox="0 0 100 78"><path d="M5 27 50 7l45 20-45 21L5 27Z"/><path d="M23 37v18c15 12 39 12 54 0V37L50 50 23 37Z"/><path d="M94 29v23"/><circle cx="94" cy="58" r="4"/></svg></div>
+        <p class="overline">Con alegría y orgullo, te invitamos a celebrar</p>
+        <h1>Arely <em>Josely</em></h1>
+        <div class="gold-rule"><span>✧</span></div>
+        <p class="graduate-title">Mi graduación</p>
+        <p class="lead">Un sueño que florece, un futuro que comienza.<br />Acompáñame en este día tan especial.</p>
+        <div class="date-stamp"><div><b>17</b><span>DICIEMBRE</span></div><i></i><div><b>2026</b><span>JUEVES</span></div></div>
+        <p class="city-label">IQUITOS · PERÚ</p>
+        <button class="cta scene-next">Descubrir la invitación <span>↓</span></button>
+      </section>
+
+      <section class="scene scene-story" data-index="1">
+        <div class="story-heading"><p class="overline">Cada paso me trajo hasta aquí</p><h2>Un logro que también<br /><em>es de mi familia.</em></h2></div>
+        <div class="memory-frame">
+          <div class="photo-gallery" id="photoGallery" aria-label="Galería de fotos de la promoción">
+            <img class="gallery-photo active" src="assets/fotos-estudiantes/arely-01.jpeg" alt="Retrato de Arely Josely" />
+            <img class="gallery-photo" src="assets/fotos-estudiantes/estudiantes-02.jpeg" alt="Foto grupal de la promoción de graduación" />
+            <img class="gallery-photo" src="assets/fotos-estudiantes/estudiantes-03.jpeg" alt="Otra foto grupal de los estudiantes" />
+            <img class="gallery-photo" src="assets/fotos-estudiantes/estudiantes-04.jpeg" alt="Foto grupal de los estudiantes al aire libre" />
+            <img class="gallery-photo" src="assets/fotos-estudiantes/estudiantes-05.jpeg" alt="Foto grupal de los estudiantes y sus docentes" />
+          </div>
+          <div class="frame-glint"></div>
+          <button class="book-nav book-prev" id="photoPrev" aria-label="Ver foto anterior">‹</button>
+          <button class="book-nav book-next" id="photoNext" aria-label="Ver foto siguiente">›</button>
+          <span class="page-counter" id="photoCounter">01 / 05</span>
+          <span class="frame-caption">Recuerdos de un camino inolvidable</span>
+        </div>
+        <div class="parents"><span>Con el amor de mis padres</span><strong>Marisol <i>&</i> Marcos</strong><small>Este logro también lleva vuestro nombre.</small></div>
+        <button class="cta scene-next">Vamos a celebrar <span>↓</span></button>
+      </section>
+
+      <section class="scene scene-event" data-index="2">
+        <p class="overline">Reserva esta fecha</p>
+        <h2>Una tarde para<br /><em>celebrar juntos</em></h2>
+        <div class="event-layout">
+          <article class="detail-card">
+            <span class="card-icon">✧</span><small>FECHA Y HORA</small>
+            <strong>Jueves, 17 de diciembre</strong><p>4:00 p. m. · 2026</p>
+            <div class="card-divider"></div>
+            <small>LUGAR</small><strong>Plaza de Armas</strong><p>Iquitos, Loreto</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Armas+Iquitos+Per%C3%BA" target="_blank" rel="noopener">Cómo llegar <span>↗</span></a>
+          </article>
+          <div class="map-frame"><iframe title="Mapa de la Plaza de Armas de Iquitos" src="https://www.google.com/maps?q=Plaza+de+Armas+Iquitos%2C+Per%C3%BA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span>PLAZA DE ARMAS · IQUITOS</span></div>
+        </div>
+        <p class="closing">Mis padres y yo esperamos compartir este momento contigo.</p>
+        <button class="cta replay">Volver al inicio <span>↺</span></button>
+      </section>
+
+      <section class="scene scene-thanks" data-index="3">
+        <div class="cap-mark" aria-hidden="true"><svg viewBox="0 0 100 78"><path d="M5 27 50 7l45 20-45 21L5 27Z"/><path d="M23 37v18c15 12 39 12 54 0V37L50 50 23 37Z"/><path d="M94 29v23"/><circle cx="94" cy="58" r="4"/></svg></div>
+        <p class="overline">Un logro que guardaré para siempre</p>
+        <h2>Gracias por<br /><em>acompañarme.</em></h2>
+        <div class="thanks-rule"><span>✧</span></div>
+        <p class="thanks-message">A mis padres, docentes, familiares y compañeros:<br />gracias por su cariño, apoyo y por ser parte de este camino.<br />Este logro también es de ustedes.</p>
+        <div class="year-seal"><span>PROMOCIÓN</span><strong>2026</strong></div>
+        <p class="thanks-signature">Con cariño, <b>Arely Josely</b></p>
+        <button class="cta replay">Volver al inicio <span>↺</span></button>
+      </section>
+    </div>
+
+    <footer class="footer"><span>ARELY JOSELY · GRADUACIÓN 2026</span><div class="progress"><i id="progressFill"></i></div><span id="sceneNumber">01 / 04</span></footer>
+    <div class="side-label">UNA NUEVA HISTORIA COMIENZA <i>✦</i></div>
+    <audio id="music" loop preload="metadata"><source src="assets/musica-graduacion.mpeg" type="audio/mpeg" /></audio>
+  </main>
+
+  <div class="envelope-screen" id="envelope" aria-hidden="false">
+    <div class="envelope-aura"></div>
+    <div class="envelope"><div class="env-back"></div><div class="letter"><small>Una invitación especial</small><b>Arely <i>Josely</i></b><span>Promoción 2026</span></div><div class="env-flap"></div><div class="env-front"></div><div class="cap-seal" aria-label="Birrete de graduación"><svg viewBox="0 0 100 78"><path d="M5 27 50 7l45 20-45 21L5 27Z"/><path d="M23 37v18c15 12 39 12 54 0V37L50 50 23 37Z"/><path d="M94 29v23"/><circle cx="94" cy="58" r="4"/></svg></div></div>
+    <p>Una gran meta merece una gran celebración</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

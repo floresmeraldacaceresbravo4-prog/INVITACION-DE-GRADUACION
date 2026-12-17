@@ -1,0 +1,18 @@
+ARELY JOSELY · Invitación de graduación
+
+Abre index.html en un navegador moderno. La invitación no necesita instalación ni tiene desplazamiento vertical.
+
+Incluye:
+- Diseño adaptable para celulares, tablets y computadoras.
+- Sobre animado que se abre a los dos segundos, navegación automática entre secciones y menú manual.
+- Fuegos artificiales dibujados en Canvas y video personal de fondo y recuerdos.
+- Datos: Arely Josely; padres Marisol y Marcos; jueves 17 de diciembre de 2026, 4:00 p. m.; Plaza de Armas de Iquitos.
+- Mapa y enlace de Google Maps. Página final de agradecimiento con el año de promoción 2026.
+
+La canción recibida está integrada en assets/musica-graduacion.mpeg. La página intenta reproducirla al abrir; algunos navegadores bloquean el autoplay con sonido y, en ese caso, se activa con el botón o el primer toque. Las cinco fotos se muestran en un álbum tipo libro: avanzan solas, se pueden pasar con las flechas y el contador permite ver cuál está en pantalla.
+
+Los videos y las imágenes del mapa se cargan localmente o desde Google Maps según corresponda. Confirma la hora y el punto exacto de reunión antes de compartir.
+
+En las esquinas se usa el recurso de birrete y diploma fotorealista de InfyPNG (licencia de uso personal y comercial indicada por la fuente): https://infypng.com/graduation-cap-and-diploma-clipart-141020480. Las imágenes se cargan desde la web, por lo que requieren conexión a Internet.
+
+El álbum permanece abierto el tiempo suficiente para recorrer todas las fotos antes de avanzar a la celebración.
